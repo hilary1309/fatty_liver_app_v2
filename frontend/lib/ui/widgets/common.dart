@@ -98,13 +98,11 @@ class KeyValueRow extends StatelessWidget {
             child: Text(label, style: textTheme.bodyMedium?.copyWith(color: AppColors.inkMuted)),
           ),
           const SizedBox(width: Space.md),
-          Flexible(
-            child: Text(
-              value,
-              textAlign: TextAlign.right,
-              style: textTheme.bodyMedium?.copyWith(
-                fontFeatures: const [FontFeature.tabularFigures()],
-              ),
+                    Text(
+            value,
+            textAlign: TextAlign.right,
+            style: textTheme.bodyMedium?.copyWith(
+              fontFeatures: const [FontFeature.tabularFigures()],
             ),
           ),
         ],
